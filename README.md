@@ -452,3 +452,4 @@ LeetCode
 | 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | [Erlang](./algorithms/erlang/find-subtree-sizes-after-changes/find_subtree_sizes.erl) | Medium |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | [Erlang](./algorithms/erlang/check-if-all-as-appears-before-all-bs/check_string.erl) | Easy |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | [Erlang](./algorithms/erlang/product-of-the-last-k-numbers/product_of_numbers_init_.erl) | Medium |
+| 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [Erlang](./algorithms/erlang/maximum-subarray-with-equal-products/max_length.erl) | Easy |
