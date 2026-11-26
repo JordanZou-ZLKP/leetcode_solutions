@@ -454,3 +454,4 @@ LeetCode
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | [Erlang](./algorithms/erlang/product-of-the-last-k-numbers/product_of_numbers_init_.erl) | Medium |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [Erlang](./algorithms/erlang/maximum-subarray-with-equal-products/max_length.erl) | Easy |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | [Erlang](./algorithms/erlang/smallest-unique-subarray/smallest_unique_subarray.erl) | Hard |
+| 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | [Erlang](./algorithms/erlang/stone-removal-game/can_alice_win.erl) | Easy |
