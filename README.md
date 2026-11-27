@@ -455,3 +455,4 @@ LeetCode
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | [Erlang](./algorithms/erlang/maximum-subarray-with-equal-products/max_length.erl) | Easy |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | [Erlang](./algorithms/erlang/smallest-unique-subarray/smallest_unique_subarray.erl) | Hard |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | [Erlang](./algorithms/erlang/stone-removal-game/can_alice_win.erl) | Easy |
+| 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [Erlang](./algorithms/erlang/maximum-number-of-items-from-sale-i/maximum_sale_items.erl) | Medium |
