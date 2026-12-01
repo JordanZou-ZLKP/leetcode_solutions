@@ -456,3 +456,7 @@ LeetCode
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | [Erlang](./algorithms/erlang/smallest-unique-subarray/smallest_unique_subarray.erl) | Hard |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | [Erlang](./algorithms/erlang/stone-removal-game/can_alice_win.erl) | Easy |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | [Erlang](./algorithms/erlang/maximum-number-of-items-from-sale-i/maximum_sale_items.erl) | Medium |
+| 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | [Erlang](./algorithms/erlang/maximum-number-of-items-from-sale-ii/maximum_sale_items.erl) | Medium |
+| 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | [Erlang](./algorithms/erlang/process-restricted-friend-requests/friend_requests.erl) | Hard |
+| 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Erlang](./algorithms/erlang/apply-discount-every-n-orders/cashier_init_.erl) | Medium |
+| 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [Erlang](./algorithms/erlang/ugly-number-iii/nth_ugly_number.erl) | Medium |
