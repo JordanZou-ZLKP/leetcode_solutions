@@ -460,3 +460,4 @@ LeetCode
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | [Erlang](./algorithms/erlang/process-restricted-friend-requests/friend_requests.erl) | Hard |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Erlang](./algorithms/erlang/apply-discount-every-n-orders/cashier_init_.erl) | Medium |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [Erlang](./algorithms/erlang/ugly-number-iii/nth_ugly_number.erl) | Medium |
+| 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | [Erlang](./algorithms/erlang/smallest-string-with-swaps/smallest_string_with_swaps.erl) | Medium |
