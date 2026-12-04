@@ -461,3 +461,5 @@ LeetCode
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | [Erlang](./algorithms/erlang/apply-discount-every-n-orders/cashier_init_.erl) | Medium |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | [Erlang](./algorithms/erlang/ugly-number-iii/nth_ugly_number.erl) | Medium |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | [Erlang](./algorithms/erlang/smallest-string-with-swaps/smallest_string_with_swaps.erl) | Medium |
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [Erlang](./algorithms/erlang/sort-items-by-groups-respecting-dependencies/sort_items.erl) | Hard |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Erlang](./algorithms/erlang/first-matching-character-from-both-ends/first_matching_index.erl) | Easy |
