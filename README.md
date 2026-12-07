@@ -463,3 +463,6 @@ LeetCode
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | [Erlang](./algorithms/erlang/smallest-string-with-swaps/smallest_string_with_swaps.erl) | Medium |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | [Erlang](./algorithms/erlang/sort-items-by-groups-respecting-dependencies/sort_items.erl) | Hard |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [Erlang](./algorithms/erlang/first-matching-character-from-both-ends/first_matching_index.erl) | Easy |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Erlang](./algorithms/erlang/resulting-string-after-adjacent-removals/resulting_string.erl) | Medium |
+| 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [Erlang](./algorithms/erlang/valid-arrangement-of-pairs/valid_arrangement.erl) | Hard |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Erlang](./algorithms/erlang/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum_buckets.erl) | Medium |
