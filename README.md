@@ -466,3 +466,4 @@ LeetCode
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | [Erlang](./algorithms/erlang/resulting-string-after-adjacent-removals/resulting_string.erl) | Medium |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [Erlang](./algorithms/erlang/valid-arrangement-of-pairs/valid_arrangement.erl) | Hard |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Erlang](./algorithms/erlang/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum_buckets.erl) | Medium |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [Erlang](./algorithms/erlang/minimum-average-difference/minimum_average_difference.erl) | Medium |
