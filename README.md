@@ -467,3 +467,4 @@ LeetCode
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | [Erlang](./algorithms/erlang/valid-arrangement-of-pairs/valid_arrangement.erl) | Hard |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Erlang](./algorithms/erlang/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum_buckets.erl) | Medium |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [Erlang](./algorithms/erlang/minimum-average-difference/minimum_average_difference.erl) | Medium |
+| 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | [Erlang](./algorithms/erlang/match-substring-after-replacement/match_replacement.erl) | Hard |
