@@ -468,3 +468,4 @@ LeetCode
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | [Erlang](./algorithms/erlang/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum_buckets.erl) | Medium |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [Erlang](./algorithms/erlang/minimum-average-difference/minimum_average_difference.erl) | Medium |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | [Erlang](./algorithms/erlang/match-substring-after-replacement/match_replacement.erl) | Hard |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | [Erlang](./algorithms/erlang/replace-elements-in-an-array/array_change.erl) | Medium |
