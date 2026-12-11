@@ -469,3 +469,4 @@ LeetCode
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | [Erlang](./algorithms/erlang/minimum-average-difference/minimum_average_difference.erl) | Medium |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | [Erlang](./algorithms/erlang/match-substring-after-replacement/match_replacement.erl) | Hard |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | [Erlang](./algorithms/erlang/replace-elements-in-an-array/array_change.erl) | Medium |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | [Erlang](./algorithms/erlang/subsequence-after-one-replacement/can_make_subsequence.erl) | Medium |
