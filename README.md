@@ -470,3 +470,6 @@ LeetCode
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | [Erlang](./algorithms/erlang/match-substring-after-replacement/match_replacement.erl) | Hard |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | [Erlang](./algorithms/erlang/replace-elements-in-an-array/array_change.erl) | Medium |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | [Erlang](./algorithms/erlang/subsequence-after-one-replacement/can_make_subsequence.erl) | Medium |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Erlang](./algorithms/erlang/maximum-product-of-three-elements-after-one-replacement/max_product.erl) | Medium |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | [Erlang](./algorithms/erlang/replace-all-digits-with-characters/replace_digits.erl) | Easy |
+| 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [Erlang](./algorithms/erlang/count-fertile-pyramids-in-a-land/count_pyramids.erl) | Hard |
