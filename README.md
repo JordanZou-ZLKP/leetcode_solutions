@@ -473,3 +473,4 @@ LeetCode
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | [Erlang](./algorithms/erlang/maximum-product-of-three-elements-after-one-replacement/max_product.erl) | Medium |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | [Erlang](./algorithms/erlang/replace-all-digits-with-characters/replace_digits.erl) | Easy |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [Erlang](./algorithms/erlang/count-fertile-pyramids-in-a-land/count_pyramids.erl) | Hard |
+| 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | [Erlang](./algorithms/erlang/find-all-groups-of-farmland/find_farmland.erl) | Medium |
