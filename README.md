@@ -474,3 +474,4 @@ LeetCode
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | [Erlang](./algorithms/erlang/replace-all-digits-with-characters/replace_digits.erl) | Easy |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | [Erlang](./algorithms/erlang/count-fertile-pyramids-in-a-land/count_pyramids.erl) | Hard |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | [Erlang](./algorithms/erlang/find-all-groups-of-farmland/find_farmland.erl) | Medium |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | [Erlang](./algorithms/erlang/longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest_subarray.erl) | Medium |
