@@ -480,3 +480,4 @@ LeetCode
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | [Erlang](./algorithms/erlang/check-if-string-is-a-prefix-of-array/is_prefix_string.erl) | Easy |
 | 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | [Erlang](./algorithms/erlang/sum-of-subarray-ranges/sub_array_ranges.erl) | Medium |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | [Erlang](./algorithms/erlang/check-if-an-original-string-exists-given-two-encoded-strings/possibly_equals.erl) | Hard |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Erlang](./algorithms/erlang/minimum-deletions-for-at-most-k-distinct-characters/min_deletion.erl) | Easy |
