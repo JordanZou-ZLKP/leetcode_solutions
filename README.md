@@ -483,3 +483,4 @@ LeetCode
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | [Erlang](./algorithms/erlang/minimum-deletions-for-at-most-k-distinct-characters/min_deletion.erl) | Easy |
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | [Erlang](./algorithms/erlang/total-appeal-of-a-string/appeal_sum.erl) | Hard |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [Erlang](./algorithms/erlang/bulb-switcher/bulb_switch.erl) | Medium |
+| 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | [Erlang](./algorithms/erlang/bulb-switcher-ii/flip_lights.erl) | Medium |
